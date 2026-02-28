@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto</title>
+    <link rel="stylesheet" href="estyle.css" type="text/css">
+</head>
+<body>
+
+    <header>
+        <div>
+            <h1 class="titulo">Contacto Turísticos</h1>
+        </div>
+    </header>
+    <main>
+        <form class="menu principal">
+            <nav class="inicio">
+                <ul>
+                    <li><a href="index.html">pagina principal</a>
+                    <li><a href="destinos.html">destinos</a>
+                </ul>
+            </nav>
+        </form>
+    </main>
+
+    <h1>Formulario de Turismo</h1>
+    
+    <form>
+      <label for="nombre">Nombre completo:</label>
+      <input type="text" id="nombre" name="nombre" placeholder="Nombre y apellido" required />
+
+      <label for="correo">Correo electrónico:</label>
+      <input type="email" id="correo" name="correo" placeholder="Email" required />
+
+      <label for="destino">Seleccione la provincia a visitar:</label>
+      <input type="text" id="destino" name="destino" list="provincias" placeholder="provincia" required />
+      <datalist id="provincias">
+        <option value="Bariloche" />
+        <option value="Misiones" />
+        <option value="Cordoba" />
+        <option value="salta" />
+      </datalist>
+
+      <label for="fecha">Fecha estimada:</label>
+      <input type="date" id="fecha" name="fecha" required />
+
+      <fieldset>
+        <legend>Tipo de viaje:</legend>
+        <label><input type="radio" name="tipo_viaje" value="aventura" /> Aventura</label>
+        <label><input type="radio" name="tipo_viaje" value="descanso" /> Descanso</label>
+        <label><input type="radio" name="tipo_viaje" value="cultural" /> Cultural</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Intereses:</legend>
+        <label><input type="checkbox" name="intereses" value="excursiones" /> Excursiones</label>
+        <label><input type="checkbox" name="intereses" value="gastronomia" /> Gastronomía</label>
+        <label><input type="checkbox" name="intereses" value="alojamiento" /> Alojamiento</label>
+      </fieldset>
+
+      <label for="comentarios">Comentarios:</label>
+      <textarea id="comentarios" name="comentarios" rows="4" placeholder="Deja tu comentario aqui"></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+
+    <section class="contacto">
+      <h2>Información de contacto</h2>
+      <p>Dirección: Av. Siempre Viva 123, Buenos Aires</p>
+      <p>Teléfono: +54 11 1111-1111</p>
+      <p>Horarios: Lunes a Viernes, 9:00 a 18:00</p>
+    </section>
+
+    <section class="redes">
+      <h2>Seguinos en redes</h2>
+      <a href="#">Facebook</a> |
+      <a href="#">Instagram</a> |
+      <a href="#">Twitter</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 comisión 3 |Huguetti Milagros</p>
+    </footer>
+</body>
+</html>

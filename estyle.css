@@ -1,0 +1,201 @@
+.navegador {
+    color: white;
+    background-color: tomato;
+    font-size: 20px;
+    position: fixed;
+    border-radius: 10px;
+}
+.titulo{
+    font-size: 50px;
+     color: #fff;
+    text-align: center;
+    text-shadow: 
+        0 0 5px #fff, 
+        0 0 10px rgb(98, 0, 255), 
+        0 0 20px rgb(255, 0, 170), 
+        0 0 40px rgb(255, 0, 191);
+    }
+
+.inicio {
+     color: #fff; 
+    font-size: 25px;
+    text-shadow: 0 0 10px #fff,   
+                 0 0 20px rgb(183, 0, 255),  
+                 0 0 30px #f0f, 
+                 0 0 40px #f0f,
+                 0 0 50px #f0f,
+                 0 0 60px #f0f,
+                 0 0 70px #f0f;
+}
+
+.formulario-derecha {
+    text-align: right;
+    padding: 7px;
+    
+}
+
+
+.logo {
+    width: 100px;
+    height: auto;
+   
+}
+
+.logo2 {
+    float: right;
+    width: 100PX;
+    height: auto;
+}
+
+.imagenes{
+    display: flex;
+    
+    width: 300px;
+    height: auto;
+    
+
+}
+.imagenes figure{
+     width: 200px;
+     margin-bottom: 2rem;
+     }
+
+.imagenes img {
+max-width: 100%;
+height: auto;
+border-radius: 8px;
+}
+
+
+.viajes {
+  display: flex;           
+  flex-wrap: wrap;         
+  gap: 20px;               
+  justify-content: center; 
+  padding: 20px;
+}
+
+.centrado-horizontal {
+  text-align: center;
+  margin-top: 50px; 
+  }
+
+.mapa {
+  display: flex;              
+      justify-content: center;   
+      align-items: center;       
+      height: 100vh;             
+      margin: 0; 
+}
+.texto-ancho {
+
+  text-align: left;
+  padding: 10px;
+  font-size: 20px;
+  background-color: rgb(255, 253, 255);
+  }
+
+  table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 30px;
+  background-color: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to bottom, #cf4ba8, #e5e5ee); 
+  color: #000000;
+  margin: 5px;
+ 
+}
+header {
+  position: static;
+  top: 0;
+  z-index: 1000;
+  background-color: #ffffff;
+  border-radius: 10px;
+}
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 10px;
+}
+
+.galeria figure {
+  border: 1px solid #6f1792;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  background-color: #61185b;
+  max-width: 220px;
+  text-align: center;
+}
+
+.galeria img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.galeria figcaption {
+  margin-top: 8px;
+  font-size: 0.95em;
+  color: #333;
+}
+.video-paisaje {
+  width: 853px;
+  height: 480px;
+}
+.contenedor-video {
+  display: flex;
+  flex-direction: column;       
+  align-items: center;            
+  justify-content: center;
+  min-height: 100vh;            
+  gap: 20px;                    
+}
+
+
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+legend {
+  font-weight: bold;
+}
+
+datalist {
+  padding: 0.5em;
+  font-size: 1em;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+button {
+  background-color: #f0f;
+  color: white;
+  border: none;
+  padding: 0.75em;
+  cursor: pointer;
+  font-size: 1em;
+  border-radius: 4px;
+}
+
+button:hover {
+  background-color: #61185b;
+}
+
+fieldset {
+  border: 1px solid #ccc;
+  padding: 1em;
+}
+
+.contacto, .redes {
+  margin-top: 2em;
+}
